@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A self-hosted bridge between a compatible MCP client and a single linked WhatsApp account.">
+  <meta name="theme-color" content="#f4f3ee">
+  <title>WhatsApp MCP</title>
+  <link rel="canonical" href="https://ravhello.github.io/whatsapp-mcp/">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="head">
+    <div class="wrap">
+      <a class="brand" href="https://github.com/ravhello/whatsapp-mcp"><span>ravhello /</span> whatsapp-mcp</a>
+      <nav aria-label="Project links">
+        <a href="https://github.com/ravhello/whatsapp-mcp">Fork source</a>
+        <a href="#workflow">How it works</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="project-title">
+      <div>
+        <p class="eyebrow">Fork of verygoodplugins/whatsapp-mcp</p>
+        <h1 id="project-title">WhatsApp MCP</h1>
+        <p class="lead">A self-hosted bridge between a compatible MCP client and a single linked WhatsApp account.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/ravhello/whatsapp-mcp#readme">Read the documentation</a>
+          <a class="button" href="https://github.com/verygoodplugins/whatsapp-mcp">See the upstream project</a>
+        </div>
+      </div>
+      <figure class="frame diagram">
+          <figcaption>How the components connect</figcaption>
+          <ol class="sequence">
+            <li><strong>MCP client</strong><span>Requests chat context</span></li>
+            <li><strong>Python MCP server</strong><span>Provides tools and reads stored messages</span></li>
+            <li><strong>Go bridge</strong><span>Syncs the linked WhatsApp account</span></li>
+          </ol>
+        </figure>
+    </section>
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <h2 id="workflow-title">What runs on your machine</h2>
+      <ol class="steps">
+        <li><h3>Link an account</h3><p>The bridge connects to one WhatsApp account you control as a linked device.</p></li>
+        <li><h3>Find conversation context</h3><p>The MCP server exposes chat history and contact lookup to a compatible client.</p></li>
+        <li><h3>Review message actions</h3><p>Outgoing actions use the linked account. Review each action in your client before it runs.</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer class="wrap context">
+    <p>The bridge and MCP server run in a self-hosted environment. This page documents the public fork.</p>
+    <a href="https://github.com/ravhello/whatsapp-mcp/blob/main/ROADMAP.md">Read the fork roadmap</a>
+  </footer>
+</body>
+</html>
